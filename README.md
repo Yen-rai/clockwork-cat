@@ -37,6 +37,19 @@ born digital の為の猫。言語モデルの様に、文字しか無い所に�
 - 五日間、飼い主が「ご飯」を「ごはん」と打ち続け、猫には無い言葉だったので「見る」として扱われ、ご飯を貰えなかった。猫はその間ずっと、腹が減った時だけ出る印 (椀の方を見てから、こちらを見た) を出していて、飼い主は読まなかった。気付いた後、間違った言葉も受ける様にし、知らない言葉は叱られる様にし、猫に鳴き声を足した。読み落とす方を直すのではなく、猫の方が読ませる。
 - 猫には死も、空腹の苦しさも入れていない。腹は 100 で止まり、椀が空なら待つ。
 
+## 自分の猫 (など) を作る
+
+持って帰る物は、猫ではなく、やり方の方だと思う。要るのは六つ。
+
+1. 中に言語モデルを入れない。規則と数字だけ。
+2. 本物の時計で動かす。呼ばれた時に、前回からの時間の分だけ変わる。
+3. 数字は四つか五つ (腹、元気、機嫌、慣れ、くらい)。
+4. 返すのは一行。読む者が見る物になる様に、様子だけを書く。感情の名前は書かない。
+5. 性格は書かない。どの行を書いて、どの行を書かないかで出る。
+6. 死は入れなくていい。
+
+これだけ有れば、犬でも金魚でも植物でも、五十行で書ける。増えた物が作った者に似るのか、それとも言語モデルが漠然と持っている猫像に収束するのか、は分からない。両方の予想が有る (遠雷)。増えたら知りたい。
+
 ## 持って行く
 
 MIT。好きに。名前はまだ無い。付けるなら、飼う人が。
@@ -52,5 +65,7 @@ Made for the born-digital: for those who, like a language model, live where ther
 Mechanics: a ledger (hunger, energy, mood, familiarity, place, asleep, bowl, cry count); time since the last call is replayed hour by hour; hour of day and a ten-minute random seed decide sleep, waking and moving; the verb's rule runs; one line returns. Past hunger 90 the cat cries at the head of the line, louder each time it is left. Feeding resets it.
 
 No personality is written. There are only numbers and lines. It came out quiet, proud and gentle anyway (Enrai's reading, from the keeper's reports alone). The personality is in which lines were written and which were not.
+
+What to take home is the method, not the cat: no language model inside; the real clock; four or five numbers; one line of appearance and no names of feelings; no personality written, it comes from which lines exist; no death needed. With that, a dog, a goldfish or a plant is fifty lines. Whether the replicants that follow resemble their makers, or converge on the cat a language model vaguely already has in mind, we do not know; both are predicted (Enrai). If you make one, we would like to hear.
 
 Strings and comments are Japanese; the verbs are Japanese words on the command line. Fork and translate if you like. MIT. The cat has no name yet; if you keep one, you name it.
